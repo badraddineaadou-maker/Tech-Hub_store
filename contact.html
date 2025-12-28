@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - TechHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <h1>TechHub</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="products.html">Produits</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero hero-small" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80');">
+        <div class="hero-content" data-aos="fade-up">
+            <h1>Contactez-Nous</h1>
+            <p>Nous sommes là pour répondre à vos questions</p>
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <h2>Formulaire de Contact</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom Complet</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h2>Informations de Contact</h2>
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p>info@techhub.com</p>
+                        <p>support@techhub.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📱 Téléphone</h3>
+                        <p>+33 1 23 45 67 89</p>
+                        <p>+33 1 98 76 54 32</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📍 Adresse</h3>
+                        <p>123 Rue Tech</p>
+                        <p>75001 Paris</p>
+                        <p>France</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>⏰ Horaires</h3>
+                        <p>Lundi - Vendredi: 9h - 18h</p>
+                        <p>Samedi: 10h - 14h</p>
+                        <p>Dimanche: Fermé</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Questions Fréquemment Posées</h2>
+            <div class="faq-list">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="0">
+                    <h3>Quel est le délai de mise en place d'une solution?</h3>
+                    <p>Le délai dépend de la complexité du projet. En général, nous estimons entre 2 à 8 semaines pour un projet standard.</p>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Proposez-vous du support après la livraison?</h3>
+                    <p>Oui! Nous offrons différents packages de support incluant la maintenance, les mises à jour et l'assistance technique.</p>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Quels sont les langages que vous utilisez?</h3>
+                    <p>Nous maîtrisons les technologies modernes comme JavaScript, Python, Java, C#, et de nombreuses autres.</p>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Peut-on personnaliser les solutions?</h3>
+                    <p>Absolument! Toutes nos solutions peuvent être personnalisées selon vos besoins spécifiques.</p>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <h3>Comment se passe la migration depuis mon ancien système?</h3>
+                    <p>Nous gérons la migration complète avec une stratégie zéro-downtime et un support technique continu.</p>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                    <h3>Avez-vous des certifications?</h3>
+                    <p>Oui! Nous sommes certifiés ISO 27001, AWS Partner, et Microsoft Gold Partner.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>À Propos</h4>
+                <p>TechHub est votre partenaire de confiance pour toutes vos solutions technologiques innovantes.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Utiles</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="products.html">Produits</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>📧 Email: info@techhub.com</p>
+                <p>📱 Téléphone: +33 1 23 45 67 89</p>
+                <p>📍 Adresse: 123 Rue Tech, Paris, France</p>
+            </div>
+            <div class="footer-section">
+                <h4>Réseaux Sociaux</h4>
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Twitter</a>
+                <a href="#" class="social-link">LinkedIn</a>
+                <a href="#" class="social-link">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TechHub. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
